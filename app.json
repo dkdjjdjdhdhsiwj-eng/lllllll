@@ -1,0 +1,36 @@
+{
+  "name": "Fire",
+  "description": " اهلا بكم في تنصيب سورس صيد اليوزرات !",
+  "logo" : "https://telegra.ph/file/944dd404b18cbe0efdd6c.jpg",
+    "stack": "container",
+  "repository": "https://github.com/suorsemax/-Fire-OF-kings-",
+  "keywords": [
+      "python",
+      "chatbot",
+      "telegrambot"
+  ],
+  "website": "https://github.com/suorsemax/-Fire-OF-kings-",
+  "env": {
+      "APP_ID": {
+          "description": "ايبي ايدي",
+          "value": "27455984",
+          "required": false
+      },
+      "APP_HASH": {
+          "description": "ايبي هاش",
+          "value": "62d5f68ce2e9189636967120220f5755",
+          "required": false
+      },
+      "TERMUX": {
+          "description": "كود تيرمكس",
+          "value": "",
+          "required": true
+      }
+  },
+  "formation": {
+    "worker": {
+      "quantity": 1,
+      "size": "basic"
+    }
+  }
+}
